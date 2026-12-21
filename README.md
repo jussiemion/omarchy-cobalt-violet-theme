@@ -17,8 +17,8 @@ omarchy theme set "Cobalt Violet"
 
 ## Video wallpapers
 
-- `backgrounds/1-lit-killah.mp4`
-- `backgrounds/2-moonlight-retrowave.mp4`
+- `backgrounds/loops/1-lit-killah.mp4`
+- `backgrounds/loops/2-moonlight-retrowave.mp4`
 
 Animated playback requires a separate player/integration. This theme does not install one. The videos are provided for personal, non-commercial use. See [sources and third-party rights](WALLPAPERS.md).
 
@@ -51,3 +51,7 @@ Theme package: GPL-3.0-only. Darcula Solid-derived editor styling retains its MI
 - Telegram Desktop: https://github.com/telegramdesktop/tdesktop
 
 Third-party wallpaper videos have separate rights and are not covered by the software license. See `WALLPAPERS.md`.
+
+## Catalog installs
+
+The current official registry installs the palette, preview and wallpaper stills/loops. Custom editor, RGB and Telegram files remain available in this repository as optional extras; the registry does not install per-application overrides. Omarchy generates its supported app themes from the palette. Live wallpapers use matching stills in `backgrounds/` and videos in `backgrounds/loops/`, as in Omarchy’s stock themes.
