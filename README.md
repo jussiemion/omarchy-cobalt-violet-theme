@@ -4,7 +4,7 @@ A dark Omarchy theme with charcoal surfaces, muted violet accents, lavender high
 
 ![Cobalt Violet desktop preview](preview.png)
 
-[Open the syntax gallery screenshot](gallery/syntax.png)
+[Open the desktop gallery with Brutalist, Neon](gallery/brutalist-desktop.png)
 
 ## Installation
 
@@ -17,11 +17,13 @@ omarchy theme set "Cobalt Violet"
 
 `colors.toml` generates colors for the shell, windows, terminals, Chrome/Chromium, Obsidian and other applications supported by the installed Omarchy release. `vscode-theme.json` supplies the custom editor styling; `keyboard.rgb` requests the separate RGB color. Hardware support and the perceived backlight color vary by device.
 
-## Wallpaper
+## Wallpapers
 
-**Brutalist, Neon** by ImmerGround is the included wallpaper and the backdrop for the gallery. The package ships a silent 1920 × 1080 loop and a matching still. Omarchy uses the still for static wallpaper and the video for animated playback.
+- **Brutalist, Neon** by ImmerGround. Silent Full HD loop and matching still.
+- **Omarchy Wordmark**. The classic Omarchy lettering in lavender on charcoal, at 3840 × 2160.
+- **Omarchy Mark**. The square Omarchy mark in the same colors and resolution.
 
-[Wallpaper source and license](WALLPAPERS.md)
+[Wallpaper sources and licenses](WALLPAPERS.md)
 
 ## Syntax accents
 
@@ -60,7 +62,7 @@ Theme package: GPL-3.0-only. Darcula Solid-derived editor styling retains its MI
 - Darcula Solid: https://github.com/jussiemion/darcula-solid
 - Telegram Desktop: https://github.com/telegramdesktop/tdesktop
 
-The bundled wallpaper and its still are CC0 1.0. See [wallpaper credits](WALLPAPERS.md).
+See [wallpaper credits](WALLPAPERS.md) for the CC0 loop and the Omarchy artwork.
 
 ## Catalog installs
 

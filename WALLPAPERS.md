@@ -4,6 +4,14 @@
 
 - `backgrounds/loops/1-brutalist-neon.mp4` is ImmerGround's original silent 1080p loop.
 - `backgrounds/1-brutalist-neon.jpg` is a frame from the loop.
-- The desktop gallery uses that same artwork.
+- The additional desktop screenshot uses that same artwork.
 
 The theme's GPL-3.0 license applies to the theme files. The bundled artwork retains its CC0 dedication.
+
+
+## Classic Omarchy backgrounds
+
+- `backgrounds/2-omarchy-wordmark.png` uses the [Omarchy source wordmark](https://github.com/omacom/omarchy/blob/quattro/logo.svg), rendered in the Cobalt Violet palette. It appears in the main desktop preview.
+- `backgrounds/3-omarchy-mark.png` was rendered from the installed Omarchy glyph by the [Omarchy background generator](https://github.com/omacom/omarchy/blob/quattro/bin/omarchy-theme-bg-generate).
+
+The upstream project notice is in [Omarchy-MIT.txt](licenses/Omarchy-MIT.txt). The [Omarchy names and marks](https://omarchy.org/brand/) identify the desktop distribution and belong to Omarchy.
