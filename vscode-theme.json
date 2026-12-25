@@ -595,7 +595,7 @@
       "name": "Comment",
       "scope": "comment",
       "settings": {
-        "foreground": "#707070"
+        "foreground": "#74877F"
       }
     },
     {
@@ -609,7 +609,7 @@
       "name": "Strings",
       "scope": "string,string.character.escape,string.template.quoted,string.template.quoted.punctuation,string.template.quoted.punctuation.single,string.template.quoted.punctuation.double,string.type.declaration.annotation,string.template.quoted.punctuation.tag",
       "settings": {
-        "foreground": "#b4a6e3"
+        "foreground": "#A6E4D3"
       }
     },
     {
@@ -630,21 +630,21 @@
       "name": "Number",
       "scope": "constant.numeric",
       "settings": {
-        "foreground": "#a88bc4"
+        "foreground": "#C5AFE2"
       }
     },
     {
       "name": "Built-in constant",
       "scope": "constant.language,variable.language",
       "settings": {
-        "foreground": "#a991c3"
+        "foreground": "#C5AFE2"
       }
     },
     {
       "name": "User-defined constant",
       "scope": "constant.character, constant.other",
       "settings": {
-        "foreground": "#ae89c8"
+        "foreground": "#C5AFE2"
       }
     },
     {
@@ -658,7 +658,7 @@
       "name": "Types, Class Types",
       "scope": "entity.name.type,meta.return.type,meta.type.annotation,meta.type.parameters,support.type.primitive",
       "settings": {
-        "foreground": "#a88bc4"
+        "foreground": "#C5AFE2"
       }
     },
     {
@@ -672,14 +672,14 @@
       "name": "Class constructor",
       "scope": "class.instance.constructor,new.expr entity.name.type",
       "settings": {
-        "foreground": "#c9b7db"
+        "foreground": "#DCB3DB"
       }
     },
     {
       "name": "Function",
       "scope": "support.function, entity.name.function",
       "settings": {
-        "foreground": "#c9b7db"
+        "foreground": "#DCB3DB"
       }
     },
     {
@@ -707,7 +707,7 @@
       "name": "Module Name",
       "scope": "quote.module",
       "settings": {
-        "foreground": "#6A8759"
+        "foreground": "#A6E4D3"
       }
     },
     {
@@ -721,28 +721,28 @@
       "name": "Tag name",
       "scope": "punctuation.definition.tag.html, punctuation.definition.tag.begin, punctuation.definition.tag.end, entity.name.tag",
       "settings": {
-        "foreground": "#c9b7db"
+        "foreground": "#DCB3DB"
       }
     },
     {
       "name": "Tag attribute",
       "scope": "entity.other.attribute-name",
       "settings": {
-        "foreground": "#CCCCCC"
+        "foreground": "#DCB3DB"
       }
     },
     {
       "name": "Object Keys",
       "scope": "meta.object-literal.key",
       "settings": {
-        "foreground": "#ae89c8"
+        "foreground": "#C5AFE2"
       }
     },
     {
       "name": "JSON Keys",
       "scope": "support.type.property-name.json",
       "settings": {
-        "foreground": "#ae89c8"
+        "foreground": "#C5AFE2"
       }
     },
     {
@@ -756,28 +756,28 @@
       "name": "TypeScript Type Casting",
       "scope": "ts.cast.expr,ts.meta.entity.class.method.new.expr.cast,ts.meta.entity.type.name.new.expr.cast,ts.meta.entity.type.name.var-single-variable.annotation,tsx.cast.expr,tsx.meta.entity.class.method.new.expr.cast,tsx.meta.entity.type.name.new.expr.cast,tsx.meta.entity.type.name.var-single-variable.annotation",
       "settings": {
-        "foreground": "#a88bc4"
+        "foreground": "#C5AFE2"
       }
     },
     {
       "name": "TypeScript Type Declaration",
       "scope": "ts.meta.type.support,ts.meta.type.entity.name,ts.meta.class.inherited-class,tsx.meta.type.support,tsx.meta.type.entity.name,tsx.meta.class.inherited-class,type-declaration,enum-declaration",
       "settings": {
-        "foreground": "#a88bc4"
+        "foreground": "#C5AFE2"
       }
     },
     {
       "name": "TypeScript Method Declaration",
       "scope": "function-declaration,method-declaration,method-overload-declaration,type-fn-type-parameters",
       "settings": {
-        "foreground": "#c9b7db"
+        "foreground": "#DCB3DB"
       }
     },
     {
       "name": "Documentation Block",
       "scope": "comment.block.documentation",
       "settings": {
-        "foreground": "#6A8759"
+        "foreground": "#74877F"
       }
     },
     {
@@ -833,7 +833,7 @@
       "name": "Class Inheritances",
       "scope": "entity.other.inherited-class",
       "settings": {
-        "foreground": "#a88bc4"
+        "foreground": "#A6E4D3"
       }
     },
     {
@@ -854,7 +854,7 @@
       "name": "YAML string value",
       "scope": "yaml.string.out",
       "settings": {
-        "foreground": "#CCCCCC"
+        "foreground": "#A6E4D3"
       }
     },
     {
@@ -896,7 +896,7 @@
       "name": "Tag string",
       "scope": "string.template.tag,string.template.punctuation.tag,string.quoted.punctuation.tag,string.quoted.embedded.tag, string.quoted.double.tag",
       "settings": {
-        "foreground": "#b4a6e3"
+        "foreground": "#A6E4D3"
       }
     },
     {
@@ -917,42 +917,42 @@
       "name": "CSS Property-value",
       "scope": "property-list.property-value,property-list.constant",
       "settings": {
-        "foreground": "#A5C261"
+        "foreground": "#A6E4D3"
       }
     },
     {
       "name": "CSS Property variable",
       "scope": "support.type.property-name.variable.css,support.type.property-name.variable.scss,variable.scss",
       "settings": {
-        "foreground": "#a88bc4"
+        "foreground": "#C5AFE2"
       }
     },
     {
       "name": "CSS Property entity",
       "scope": "entity.other.attribute-name.class.css,entity.other.attribute-name.class.scss,entity.other.attribute-name.parent-selector-suffix.css,entity.other.attribute-name.parent-selector-suffix.scss",
       "settings": {
-        "foreground": "#c9b7db"
+        "foreground": "#DCB3DB"
       }
     },
     {
       "name": "CSS Property-value",
       "scope": "property-list.property-value.rgb-value, keyword.other.unit.css,keyword.other.unit.scss",
       "settings": {
-        "foreground": "#a88bc4"
+        "foreground": "#C5AFE2"
       }
     },
     {
       "name": "CSS Property-value function",
       "scope": "property-list.property-value.function",
       "settings": {
-        "foreground": "#c9b7db"
+        "foreground": "#DCB3DB"
       }
     },
     {
       "name": "CSS constant variables",
       "scope": "support.constant.property-value.css,support.constant.property-value.scss",
       "settings": {
-        "foreground": "#A5C261"
+        "foreground": "#A6E4D3"
       }
     },
     {
@@ -966,7 +966,7 @@
       "name": "CSS ID, Selector",
       "scope": "meta.selector.css, entity.attribute-name.id, entity.other.attribute-name.pseudo-class.css,entity.other.attribute-name.pseudo-element.css",
       "settings": {
-        "foreground": "#c9b7db"
+        "foreground": "#DCB3DB"
       }
     },
     {
@@ -1063,14 +1063,14 @@
       "name": "Python types",
       "scope": "support.type.python",
       "settings": {
-        "foreground": "#8ba6c2"
+        "foreground": "#C5AFE2"
       }
     },
     {
       "name": "Python special functions",
       "scope": "support.function.magic.python",
       "settings": {
-        "foreground": "#c9b7db"
+        "foreground": "#DCB3DB"
       }
     },
     {
@@ -1087,9 +1087,36 @@
         "source.python meta.function.decorator.python support.type.python"
       ],
       "settings": {
-        "foreground": "#c9b7db"
+        "foreground": "#DCB3DB"
+      }
+    },
+    {
+      "name": "Inserted text and symbols",
+      "scope": [
+        "markup.inserted",
+        "constant.other.symbol"
+      ],
+      "settings": {
+        "foreground": "#A6E4D3"
       }
     }
   ],
-  "name": "Cobalt Violet"
+  "name": "Cobalt Violet",
+  "semanticHighlighting": true,
+  "semanticTokenColors": {
+    "string": "#A6E4D3",
+    "function": "#DCB3DB",
+    "method": "#DCB3DB",
+    "class": "#C5AFE2",
+    "interface": "#C5AFE2",
+    "type": "#C5AFE2",
+    "typeParameter": "#C5AFE2",
+    "enum": "#C5AFE2",
+    "enumMember": "#C5AFE2",
+    "number": "#C5AFE2",
+    "variable.readonly": "#C5AFE2",
+    "property": "#cccccc",
+    "parameter": "#cccccc",
+    "keyword": "#a991c3"
+  }
 }

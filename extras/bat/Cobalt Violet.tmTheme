@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Cobalt Violet</string>
+	<key>settings</key>
+	<array>
+		<dict>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#CCCCCC</string>
+				<key>background</key>
+				<string>#111111</string>
+				<key>caret</key>
+				<string>#FFFFFF</string>
+				<key>selection</key>
+				<string>#302039</string>
+				<key>lineHighlight</key>
+				<string>#1B1B1B</string>
+				<key>gutter</key>
+				<string>#111111</string>
+				<key>gutterForeground</key>
+				<string>#8A8A8D</string>
+				<key>guide</key>
+				<string>#333333</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>comment</string>
+			<key>name</key>
+			<string>Comment</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#707070</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>string, constant.other.symbol, markup.inserted</string>
+			<key>name</key>
+			<string>String, symbol and added diff lines</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#A6E4D3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>entity.name.function, support.function, variable.function, entity.name.tag</string>
+			<key>name</key>
+			<string>Functions and tags</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#DCB3DB</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>entity.name.type, support.type, constant.numeric, constant.language, constant.other</string>
+			<key>name</key>
+			<string>Types and constants</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#C5AFE2</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>keyword, storage</string>
+			<key>name</key>
+			<string>Keywords</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#A991C3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key>
+			<string>invalid, markup.deleted</string>
+			<key>name</key>
+			<string>Errors and removed diff lines</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#D35F5F</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

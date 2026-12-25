@@ -17,10 +17,20 @@ omarchy theme set "Cobalt Violet"
 
 ## Video wallpapers
 
-- `backgrounds/loops/1-lit-killah.mp4`
-- `backgrounds/loops/2-moonlight-retrowave.mp4`
+The package includes three silent Full HD wallpapers with matching stills:
 
-Animated playback requires a separate player/integration. This theme does not install one. The videos are provided for personal, non-commercial use. See [sources and third-party rights](WALLPAPERS.md).
+- Brutalist, Neon by ImmerGround
+- Violet Tunnel and Magenta Maze by OmniMediaGroup
+
+The authors release the bundled visuals under CC0. See [wallpaper sources and licensing](WALLPAPERS.md). Animation is handled by the Omarchy wallpaper player.
+
+## Syntax accents
+
+Peppermint is reserved for syntax tokens. The system palette, ANSI colors, terminal text, and interface keep their original Cobalt Violet colors.
+
+- VS Code: `vscode-theme.json` supplies the optional custom theme for direct GitHub installs.
+- Neovim: copy `extras/neovim/cobalt-violet-tokens.lua` to `~/.config/nvim/plugin/` with Omarchy's Aether colorscheme.
+- bat: copy `extras/bat/Cobalt Violet.tmTheme` to `~/.config/bat/themes/`, run `bat cache --build`, then use `bat --theme "Cobalt Violet"`.
 
 ## Telegram Desktop
 
@@ -38,6 +48,7 @@ Omarchy’s theme switch does not automatically import this Telegram package. No
 | Text / bright text | `#cccccc` / `#ffffff` |
 | UI accent | `#a991c3` |
 | Selection | `#302039` |
+| Syntax strings only | `#A6E4D3` |
 | RGB request | `#a324e0` |
 
 Neutral surfaces preserve the hierarchy of Matte Black. Warm accent slots use violet, pink and lavender; errors retain red. Dim gray is for subdued or disabled content, not body text. The release raises this gray from `#555555` to `#666666` so it passes the palette contrast check.
@@ -54,4 +65,4 @@ Third-party wallpaper videos have separate rights and are not covered by the sof
 
 ## Catalog installs
 
-The current official registry installs the palette, preview and wallpaper stills/loops. Custom editor, RGB and Telegram files remain available in this repository as optional extras; the registry does not install per-application overrides. Omarchy generates its supported app themes from the palette. Live wallpapers use matching stills in `backgrounds/` and videos in `backgrounds/loops/`, as in Omarchy’s stock themes.
+The current official registry installs the palette, preview and wallpaper stills/loops. Custom syntax, RGB and Telegram files remain available in this repository as optional extras; the registry does not install per-application overrides. Omarchy generates its supported app themes from the palette. Live wallpapers use matching stills in `backgrounds/` and videos in `backgrounds/loops/`, as in Omarchy’s stock themes.

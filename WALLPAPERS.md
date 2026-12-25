@@ -1,15 +1,13 @@
-# Third-party wallpapers
+# Wallpaper sources
 
-These videos are bundled for personal, non-commercial desktop use. They are not authored by the Cobalt Violet maintainer and are not covered by this repository’s GPL license. Do not sell them or assume additional rights from this repository. Any rights remain with the respective authors.
+The wallpaper stills and silent video files in the current package are separately licensed visual assets. They are not covered by the theme's GPL software license.
 
-| File | Download source |
-| --- | --- |
-| 1-lit-killah.mp4 | https://www.desktophut.com/Lit-Killah-4K-Live-Wallpaper |
-| 2-moonlight-retrowave.mp4 | https://www.desktophut.com/PC-Moonlight-Retro-Wave-4K-Live-Wallpaper-Free |
+| Wallpaper | Publisher | Source and license |
+| --- | --- | --- |
+| `1-brutalist-neon` | ImmerGround | [Brutalist, Neon](https://immerground.com/loops/techno-visuals), CC0 1.0 |
+| `2-violet-tunnel` | OmniMediaGroup | [Original video](https://www.youtube.com/watch?v=0iCBJAmpteM), CC0 stated for the visuals |
+| `3-magenta-maze` | OmniMediaGroup | [Original video](https://www.youtube.com/watch?v=bdwX3aK8Uh0), CC0 stated for the visuals |
 
-The sources were identified from the original filenames, file sizes and the owner’s recollection. The original artists are not verified; these links identify distribution pages rather than original-artist credits. No additional license is granted by this theme.
+The ImmerGround MP4 is the author's silent 1080p download. The OmniMediaGroup files use only the video streams, encoded to silent 1080p MP4 for compatibility. The stills are frames from the corresponding videos. The desktop preview shows Violet Tunnel in use.
 
-- DesktopHut terms: https://www.desktophut.com/page/terms-of-service
-- Copyright policy: https://www.desktophut.com/page/copyright-policy
-
-For attribution corrections or removal requests, open an issue. The upstream pages and terms govern the wallpaper content separately from the theme code.
+[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) permits redistribution and adaptation.
