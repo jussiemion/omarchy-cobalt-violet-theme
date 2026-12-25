@@ -11,7 +11,12 @@ The theme's GPL-3.0 license applies to the theme files. The bundled artwork reta
 
 ## Classic Omarchy backgrounds
 
-- `backgrounds/2-omarchy-wordmark.png` uses the [Omarchy source wordmark](https://github.com/omacom/omarchy/blob/quattro/logo.svg), rendered in the Cobalt Violet palette. It appears in the main desktop preview.
+- `backgrounds/2-omarchy-wordmark.png` uses the [Omarchy source wordmark](https://github.com/omacom/omarchy/blob/quattro/logo.svg), rendered in the Cobalt Violet palette.
 - `backgrounds/3-omarchy-mark.png` was rendered from the installed Omarchy glyph by the [Omarchy background generator](https://github.com/omacom/omarchy/blob/quattro/bin/omarchy-theme-bg-generate).
 
 The upstream project notice is in [Omarchy-MIT.txt](licenses/Omarchy-MIT.txt). The [Omarchy names and marks](https://omarchy.org/brand/) identify the desktop distribution and belong to Omarchy.
+
+
+## Desktop preview
+
+Lit Killah appears in the desktop screenshots for illustration only. The wallpaper is not included with Cobalt Violet. [Wallpaper source](https://www.desktophut.com/Lit-Killah-4K-Live-Wallpaper)

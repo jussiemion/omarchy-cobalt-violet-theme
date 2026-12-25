@@ -2,9 +2,20 @@
 
 A dark Omarchy theme with charcoal surfaces, muted violet accents, lavender highlights and a saturated purple RGB request. Inspired by Matte Black; editor styling follows Darcula Solid.
 
-![Cobalt Violet desktop preview](preview.png)
+![Cobalt Violet desktop preview with four tiled terminals](preview.png)
 
-[Open the desktop gallery with Brutalist, Neon](gallery/brutalist-desktop.png)
+*Lit Killah is shown for illustration only. The wallpaper is not included with the theme.* [Wallpaper source](https://www.desktophut.com/Lit-Killah-4K-Live-Wallpaper)
+
+<details>
+<summary>Desktop gallery</summary>
+
+| System overview | Code and search |
+| --- | --- |
+| [![Fastfetch, btop, code and a file tree](gallery/01-store-overview.png)](gallery/01-store-overview.png) | [![CSS, Ripgrep and a file tree](gallery/08-code-and-search.png)](gallery/08-code-and-search.png) |
+
+[Desktop with the bundled Brutalist, Neon wallpaper](gallery/brutalist-desktop.png)
+
+</details>
 
 ## Installation
 
