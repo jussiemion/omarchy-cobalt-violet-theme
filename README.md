@@ -22,7 +22,7 @@ A dark Omarchy theme with charcoal surfaces, muted violet accents, lavender high
 Install from GitHub:
 
 ```sh
-omarchy theme install https://github.com/jussiemion/omarchy-cobalt-violet-theme
+omarchy theme install https://github.com/itsam0748/omarchy-cobalt-violet-theme
 omarchy theme set "Cobalt Violet"
 ```
 
@@ -70,7 +70,7 @@ Neutral surfaces preserve the hierarchy of Matte Black. Warm accent slots use vi
 Theme package: GPL-3.0-only. Darcula Solid-derived editor styling retains its MIT notice in `licenses/Darcula-Solid-MIT.txt`. Telegram palette defaults derive from Telegram Desktop (GPL-3.0).
 
 - Omarchy / Matte Black: https://github.com/omacom-io/omarchy
-- Darcula Solid: https://github.com/jussiemion/darcula-solid
+- Darcula Solid: https://github.com/itsam0748/darcula-solid
 - Telegram Desktop: https://github.com/telegramdesktop/tdesktop
 
 See [wallpaper credits](WALLPAPERS.md) for the CC0 loop and the Omarchy artwork.
